@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    color: #5b21b6;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.flashcard-container {
+    width: 100%;
+    height: 280px;
+    perspective: 1000px;
+    margin-bottom: 25px;
+}
+
+.flashcard {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+}
+
+.flashcard.flipped {
+    transform: rotateY(180deg);
+}
+
+.card-face {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #f5f3ff;
+    border: 2px solid #ddd6fe;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.card-front {
+    transform: rotateY(0deg);
+}
+
+.card-back {
+    transform: rotateY(180deg);
+    background: #ede9fe;
+}
+
+.card-face p {
+    color: #7c3aed;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card-face h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 5px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.show-btn {
+    background: #7c3aed;
+    color: white;
+}
+
+.known-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.navigation button {
+    background: #ddd6fe;
+    color: #4c1d95;
+}
+
+#cardNumber {
+    font-weight: bold;
+}
+
+.score {
+    margin: 20px 0;
+    color: #5b21b6;
+}
+
+#progressText {
+    color: #777;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 20px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #7c3aed, #a78bfa);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.manage {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.add-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.edit-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+}
+
+footer {
+    margin-top: 25px;
+    color: #888;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 18px;
+    }
+
+    .flashcard-container {
+        height: 300px;
+    }
+
+    .navigation button {
+        padding: 10px;
+    }
+
+    .card-face h2 {
+        font-size: 18px;
+    }
+}

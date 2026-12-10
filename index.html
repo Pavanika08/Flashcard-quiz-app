@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📚 Flashcard Quiz App</h1>
+        <p>Learn something new every day!</p>
+    </header>
+
+    <div class="flashcard-container">
+        <div class="flashcard" id="flashcard">
+
+            <div class="card-face card-front">
+                <p>QUESTION</p>
+                <h2 id="question"></h2>
+                <button id="showAnswer" class="show-btn">Flip Card</button>
+            </div>
+
+            <div class="card-face card-back">
+                <p>ANSWER</p>
+                <h2 id="answer"></h2>
+                <button id="hideAnswer" class="show-btn">Flip Back</button>
+                <button id="knownBtn" class="known-btn">✓ I Know This</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="navigation">
+        <button id="prevBtn">← Previous</button>
+        <span id="cardNumber">1 / 10</span>
+        <button id="nextBtn">Next →</button>
+    </div>
+
+    <div class="score">
+        <h3>My Score: <span id="score">0</span></h3>
+        <p id="progressText">0% Completed</p>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <div class="manage">
+        <button id="addBtn" class="add-btn">+ Add Flashcard</button>
+        <button id="editBtn" class="edit-btn">✏️ Edit</button>
+        <button id="deleteBtn" class="delete-btn">🗑️ Delete</button>
+    </div>
+
+    <footer>
+        Keep Learning, Keep Growing! 🌟
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
